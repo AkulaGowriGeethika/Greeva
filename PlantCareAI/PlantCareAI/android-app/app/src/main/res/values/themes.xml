@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PlantCareAI" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryContainer">@color/light_green</item>
+        <item name="android:windowBackground">@color/soft_bg</item>
+        <item name="colorSecondary">@color/accent_sage</item>
+    </style>
+</resources>

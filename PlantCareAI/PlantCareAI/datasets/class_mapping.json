@@ -1,0 +1,89 @@
+{
+  "real_vs_artificial": [
+    "ARTIFICIAL_PLANT",
+    "REAL_PLANT"
+  ],
+  "plant_species": [
+    {
+      "id": "tomato",
+      "common_name": "Tomato",
+      "scientific_name": "Solanum lycopersicum"
+    },
+    {
+      "id": "potato",
+      "common_name": "Potato",
+      "scientific_name": "Solanum tuberosum"
+    },
+    {
+      "id": "apple",
+      "common_name": "Apple",
+      "scientific_name": "Malus domestica"
+    },
+    {
+      "id": "mango",
+      "common_name": "Mango",
+      "scientific_name": "Mangifera indica"
+    },
+    {
+      "id": "banana",
+      "common_name": "Banana",
+      "scientific_name": "Musa spp."
+    },
+    {
+      "id": "rose",
+      "common_name": "Rose",
+      "scientific_name": "Rosa spp."
+    },
+    {
+      "id": "tulsi",
+      "common_name": "Tulsi (Holy Basil)",
+      "scientific_name": "Ocimum tenuiflorum"
+    },
+    {
+      "id": "neem",
+      "common_name": "Neem",
+      "scientific_name": "Azadirachta indica"
+    },
+    {
+      "id": "hibiscus",
+      "common_name": "Hibiscus",
+      "scientific_name": "Hibiscus rosa-sinensis"
+    },
+    {
+      "id": "chilli",
+      "common_name": "Chilli",
+      "scientific_name": "Capsicum annuum"
+    },
+    {
+      "id": "brinjal",
+      "common_name": "Brinjal (Eggplant)",
+      "scientific_name": "Solanum melongena"
+    },
+    {
+      "id": "cucumber",
+      "common_name": "Cucumber",
+      "scientific_name": "Cucumis sativus"
+    },
+    {
+      "id": "cotton",
+      "common_name": "Cotton",
+      "scientific_name": "Gossypium spp."
+    },
+    {
+      "id": "rice",
+      "common_name": "Rice",
+      "scientific_name": "Oryza sativa"
+    }
+  ],
+  "plant_diseases": [
+    "Healthy Leaf",
+    "Tomato Early Blight",
+    "Tomato Late Blight",
+    "Tomato Leaf Mould",
+    "Potato Early Blight",
+    "Potato Late Blight",
+    "Apple Scab",
+    "Apple Black Rot",
+    "Powdery Mildew"
+  ]
+}
